@@ -1,0 +1,5 @@
+framework\pages\InventoryPage.class
+framework\base\BaseTest.class
+framework\pages\LoginPage.class
+tests\LoginEnvTest.class
+framework\factory\DriverFactory.class

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Bai4 - DDT with JSON + Java Faker]" guice-stage="DEVELOPMENT" verbose="0">
+  <test thread-count="5" name="User Login Test(failed)" verbose="0">
+    <classes>
+      <class name="tests.UserLoginTest">
+        <methods>
+          <include name="testLoginWithJsonData" invocation-numbers="2 3 4"/>
+          <include name="setUp"/>
+          <include name="setDynamicTestName"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- tests.UserLoginTest -->
+    </classes>
+  </test> <!-- User Login Test(failed) -->
+</suite> <!-- Failed suite [Bai4 - DDT with JSON + Java Faker] -->

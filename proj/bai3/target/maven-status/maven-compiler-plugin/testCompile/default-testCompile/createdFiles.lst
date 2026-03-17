@@ -1,0 +1,8 @@
+framework\models\LoginCaseData.class
+framework\pages\InventoryPage.class
+framework\base\BaseTest.class
+framework\utils\ExcelReader.class
+tests\LoginDDTTest.class
+framework\pages\LoginPage.class
+framework\utils\ExcelReader$1.class
+framework\factory\DriverFactory.class

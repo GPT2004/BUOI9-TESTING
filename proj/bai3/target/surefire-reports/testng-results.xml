@@ -1,0 +1,712 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="12" passed="12" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-17T14:37:25 GMT+07:00" name="Lab9-Bai3-Excel-DDT-Suite" finished-at="2026-03-17T14:37:54 GMT+07:00" duration-ms="29024">
+    <groups>
+      <group name="regression">
+        <method signature="LoginDDTTest.testLoginRegression(framework.models.LoginCaseData)[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" name="testLoginRegression" class="tests.LoginDDTTest"/>
+      </group> <!-- regression -->
+    </groups>
+    <test started-at="2026-03-17T14:37:25 GMT+07:00" name="Bai3-Login-DDT-AllGroups" finished-at="2026-03-17T14:37:54 GMT+07:00" duration-ms="29024">
+      <class name="tests.LoginDDTTest">
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String)[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:25 GMT+07:00" name="setUp" finished-at="2026-03-17T14:37:27 GMT+07:00" duration-ms="1847" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[dev]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setDynamicTestName([Ljava.lang.Object;,java.lang.reflect.Method)[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:27 GMT+07:00" name="setDynamicTestName" finished-at="2026-03-17T14:37:27 GMT+07:00" duration-ms="4" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[Ljava.lang.Object;@5ec9eefa]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[public void tests.LoginDDTTest.testLoginRegression(framework.models.LoginCaseData)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setDynamicTestName -->
+        <test-method signature="testLoginRegression(framework.models.LoginCaseData)[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:27 GMT+07:00" name="testLoginRegression" data-provider="regressionLoginData" finished-at="2026-03-17T14:37:28 GMT+07:00" duration-ms="429" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Đăng nhập chuẩn 1 [SmokeCases]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginRegression -->
+        <test-method is-config="true" signature="clearTestName()[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:28 GMT+07:00" name="clearTestName" finished-at="2026-03-17T14:37:28 GMT+07:00" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clearTestName -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:28 GMT+07:00" name="tearDown" finished-at="2026-03-17T14:37:28 GMT+07:00" duration-ms="219" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Đăng nhập chuẩn 1 [SmokeCases] status=SUCCESS method=LoginDDTTest.testLoginRegression(framework.models.LoginCaseData)[pri:0, instance:tests.LoginDDTTest@72a7c7e0] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String)[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:28 GMT+07:00" name="setUp" finished-at="2026-03-17T14:37:29 GMT+07:00" duration-ms="1391" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[dev]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setDynamicTestName([Ljava.lang.Object;,java.lang.reflect.Method)[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:29 GMT+07:00" name="setDynamicTestName" finished-at="2026-03-17T14:37:29 GMT+07:00" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[Ljava.lang.Object;@28b8f98a]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[public void tests.LoginDDTTest.testLoginRegression(framework.models.LoginCaseData)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setDynamicTestName -->
+        <test-method signature="testLoginRegression(framework.models.LoginCaseData)[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:29 GMT+07:00" name="testLoginRegression" data-provider="regressionLoginData" finished-at="2026-03-17T14:37:30 GMT+07:00" duration-ms="392" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Đăng nhập chuẩn 2 [SmokeCases]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginRegression -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:30 GMT+07:00" name="tearDown" finished-at="2026-03-17T14:37:30 GMT+07:00" duration-ms="218" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Đăng nhập chuẩn 2 [SmokeCases] status=SUCCESS method=LoginDDTTest.testLoginRegression(framework.models.LoginCaseData)[pri:0, instance:tests.LoginDDTTest@72a7c7e0] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="clearTestName()[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:30 GMT+07:00" name="clearTestName" finished-at="2026-03-17T14:37:30 GMT+07:00" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clearTestName -->
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String)[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:30 GMT+07:00" name="setUp" finished-at="2026-03-17T14:37:32 GMT+07:00" duration-ms="2143" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[dev]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setDynamicTestName([Ljava.lang.Object;,java.lang.reflect.Method)[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:32 GMT+07:00" name="setDynamicTestName" finished-at="2026-03-17T14:37:32 GMT+07:00" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[Ljava.lang.Object;@3b4ef59f]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[public void tests.LoginDDTTest.testLoginRegression(framework.models.LoginCaseData)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setDynamicTestName -->
+        <test-method signature="testLoginRegression(framework.models.LoginCaseData)[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:32 GMT+07:00" name="testLoginRegression" data-provider="regressionLoginData" finished-at="2026-03-17T14:37:33 GMT+07:00" duration-ms="555" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Đăng nhập chuẩn 3 [SmokeCases]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginRegression -->
+        <test-method is-config="true" signature="clearTestName()[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:33 GMT+07:00" name="clearTestName" finished-at="2026-03-17T14:37:33 GMT+07:00" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clearTestName -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:33 GMT+07:00" name="tearDown" finished-at="2026-03-17T14:37:33 GMT+07:00" duration-ms="224" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Đăng nhập chuẩn 3 [SmokeCases] status=SUCCESS method=LoginDDTTest.testLoginRegression(framework.models.LoginCaseData)[pri:0, instance:tests.LoginDDTTest@72a7c7e0] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String)[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:33 GMT+07:00" name="setUp" finished-at="2026-03-17T14:37:35 GMT+07:00" duration-ms="2091" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[dev]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setDynamicTestName([Ljava.lang.Object;,java.lang.reflect.Method)[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:35 GMT+07:00" name="setDynamicTestName" finished-at="2026-03-17T14:37:35 GMT+07:00" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[Ljava.lang.Object;@22cb3d59]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[public void tests.LoginDDTTest.testLoginRegression(framework.models.LoginCaseData)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setDynamicTestName -->
+        <test-method signature="testLoginRegression(framework.models.LoginCaseData)[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:35 GMT+07:00" name="testLoginRegression" data-provider="regressionLoginData" finished-at="2026-03-17T14:37:35 GMT+07:00" duration-ms="416" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[User bị khóa [NegativeCases]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginRegression -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:35 GMT+07:00" name="tearDown" finished-at="2026-03-17T14:37:36 GMT+07:00" duration-ms="189" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=User bị khóa [NegativeCases] status=SUCCESS method=LoginDDTTest.testLoginRegression(framework.models.LoginCaseData)[pri:0, instance:tests.LoginDDTTest@72a7c7e0] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="clearTestName()[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:35 GMT+07:00" name="clearTestName" finished-at="2026-03-17T14:37:35 GMT+07:00" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clearTestName -->
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String)[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:36 GMT+07:00" name="setUp" finished-at="2026-03-17T14:37:37 GMT+07:00" duration-ms="1393" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[dev]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setDynamicTestName([Ljava.lang.Object;,java.lang.reflect.Method)[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:37 GMT+07:00" name="setDynamicTestName" finished-at="2026-03-17T14:37:37 GMT+07:00" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[Ljava.lang.Object;@33e4b9c4]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[public void tests.LoginDDTTest.testLoginRegression(framework.models.LoginCaseData)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setDynamicTestName -->
+        <test-method signature="testLoginRegression(framework.models.LoginCaseData)[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:37 GMT+07:00" name="testLoginRegression" data-provider="regressionLoginData" finished-at="2026-03-17T14:37:37 GMT+07:00" duration-ms="449" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Sai mật khẩu [NegativeCases]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginRegression -->
+        <test-method is-config="true" signature="clearTestName()[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:37 GMT+07:00" name="clearTestName" finished-at="2026-03-17T14:37:37 GMT+07:00" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clearTestName -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:37 GMT+07:00" name="tearDown" finished-at="2026-03-17T14:37:38 GMT+07:00" duration-ms="198" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Sai mật khẩu [NegativeCases] status=SUCCESS method=LoginDDTTest.testLoginRegression(framework.models.LoginCaseData)[pri:0, instance:tests.LoginDDTTest@72a7c7e0] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String)[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:38 GMT+07:00" name="setUp" finished-at="2026-03-17T14:37:39 GMT+07:00" duration-ms="1460" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[dev]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLoginRegression(framework.models.LoginCaseData)[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:39 GMT+07:00" name="testLoginRegression" data-provider="regressionLoginData" finished-at="2026-03-17T14:37:40 GMT+07:00" duration-ms="457" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Username rỗng [NegativeCases]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginRegression -->
+        <test-method is-config="true" signature="setDynamicTestName([Ljava.lang.Object;,java.lang.reflect.Method)[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:39 GMT+07:00" name="setDynamicTestName" finished-at="2026-03-17T14:37:39 GMT+07:00" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[Ljava.lang.Object;@5cff729b]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[public void tests.LoginDDTTest.testLoginRegression(framework.models.LoginCaseData)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setDynamicTestName -->
+        <test-method is-config="true" signature="clearTestName()[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:40 GMT+07:00" name="clearTestName" finished-at="2026-03-17T14:37:40 GMT+07:00" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clearTestName -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:40 GMT+07:00" name="tearDown" finished-at="2026-03-17T14:37:40 GMT+07:00" duration-ms="188" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Username rỗng [NegativeCases] status=SUCCESS method=LoginDDTTest.testLoginRegression(framework.models.LoginCaseData)[pri:0, instance:tests.LoginDDTTest@72a7c7e0] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String)[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:40 GMT+07:00" name="setUp" finished-at="2026-03-17T14:37:41 GMT+07:00" duration-ms="1442" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[dev]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLoginRegression(framework.models.LoginCaseData)[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:41 GMT+07:00" name="testLoginRegression" data-provider="regressionLoginData" finished-at="2026-03-17T14:37:42 GMT+07:00" duration-ms="486" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Password rỗng [NegativeCases]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginRegression -->
+        <test-method is-config="true" signature="setDynamicTestName([Ljava.lang.Object;,java.lang.reflect.Method)[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:41 GMT+07:00" name="setDynamicTestName" finished-at="2026-03-17T14:37:41 GMT+07:00" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[Ljava.lang.Object;@10d18696]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[public void tests.LoginDDTTest.testLoginRegression(framework.models.LoginCaseData)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setDynamicTestName -->
+        <test-method is-config="true" signature="clearTestName()[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:42 GMT+07:00" name="clearTestName" finished-at="2026-03-17T14:37:42 GMT+07:00" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clearTestName -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:42 GMT+07:00" name="tearDown" finished-at="2026-03-17T14:37:42 GMT+07:00" duration-ms="290" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Password rỗng [NegativeCases] status=SUCCESS method=LoginDDTTest.testLoginRegression(framework.models.LoginCaseData)[pri:0, instance:tests.LoginDDTTest@72a7c7e0] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String)[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:42 GMT+07:00" name="setUp" finished-at="2026-03-17T14:37:44 GMT+07:00" duration-ms="1632" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[dev]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setDynamicTestName([Ljava.lang.Object;,java.lang.reflect.Method)[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:44 GMT+07:00" name="setDynamicTestName" finished-at="2026-03-17T14:37:44 GMT+07:00" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[Ljava.lang.Object;@6b8b5020]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[public void tests.LoginDDTTest.testLoginRegression(framework.models.LoginCaseData)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setDynamicTestName -->
+        <test-method signature="testLoginRegression(framework.models.LoginCaseData)[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:44 GMT+07:00" name="testLoginRegression" data-provider="regressionLoginData" finished-at="2026-03-17T14:37:44 GMT+07:00" duration-ms="502" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[User không tồn tại [NegativeCases]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginRegression -->
+        <test-method is-config="true" signature="clearTestName()[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:44 GMT+07:00" name="clearTestName" finished-at="2026-03-17T14:37:44 GMT+07:00" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clearTestName -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:44 GMT+07:00" name="tearDown" finished-at="2026-03-17T14:37:44 GMT+07:00" duration-ms="190" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=User không tồn tại [NegativeCases] status=SUCCESS method=LoginDDTTest.testLoginRegression(framework.models.LoginCaseData)[pri:0, instance:tests.LoginDDTTest@72a7c7e0] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String)[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:44 GMT+07:00" name="setUp" finished-at="2026-03-17T14:37:46 GMT+07:00" duration-ms="1573" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[dev]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setDynamicTestName([Ljava.lang.Object;,java.lang.reflect.Method)[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:46 GMT+07:00" name="setDynamicTestName" finished-at="2026-03-17T14:37:46 GMT+07:00" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[Ljava.lang.Object;@7d37ee0c]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[public void tests.LoginDDTTest.testLoginRegression(framework.models.LoginCaseData)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setDynamicTestName -->
+        <test-method signature="testLoginRegression(framework.models.LoginCaseData)[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:46 GMT+07:00" name="testLoginRegression" data-provider="regressionLoginData" finished-at="2026-03-17T14:37:46 GMT+07:00" duration-ms="586" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Username rất dài [BoundaryCases]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginRegression -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:46 GMT+07:00" name="tearDown" finished-at="2026-03-17T14:37:47 GMT+07:00" duration-ms="228" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Username rất dài [BoundaryCases] status=SUCCESS method=LoginDDTTest.testLoginRegression(framework.models.LoginCaseData)[pri:0, instance:tests.LoginDDTTest@72a7c7e0] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="clearTestName()[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:46 GMT+07:00" name="clearTestName" finished-at="2026-03-17T14:37:46 GMT+07:00" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clearTestName -->
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String)[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:47 GMT+07:00" name="setUp" finished-at="2026-03-17T14:37:49 GMT+07:00" duration-ms="2204" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[dev]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLoginRegression(framework.models.LoginCaseData)[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:49 GMT+07:00" name="testLoginRegression" data-provider="regressionLoginData" finished-at="2026-03-17T14:37:49 GMT+07:00" duration-ms="452" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Password rất dài [BoundaryCases]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginRegression -->
+        <test-method is-config="true" signature="setDynamicTestName([Ljava.lang.Object;,java.lang.reflect.Method)[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:49 GMT+07:00" name="setDynamicTestName" finished-at="2026-03-17T14:37:49 GMT+07:00" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[Ljava.lang.Object;@5a7b309b]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[public void tests.LoginDDTTest.testLoginRegression(framework.models.LoginCaseData)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setDynamicTestName -->
+        <test-method is-config="true" signature="clearTestName()[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:49 GMT+07:00" name="clearTestName" finished-at="2026-03-17T14:37:49 GMT+07:00" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clearTestName -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:49 GMT+07:00" name="tearDown" finished-at="2026-03-17T14:37:50 GMT+07:00" duration-ms="162" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Password rất dài [BoundaryCases] status=SUCCESS method=LoginDDTTest.testLoginRegression(framework.models.LoginCaseData)[pri:0, instance:tests.LoginDDTTest@72a7c7e0] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String)[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:50 GMT+07:00" name="setUp" finished-at="2026-03-17T14:37:51 GMT+07:00" duration-ms="1600" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[dev]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLoginRegression(framework.models.LoginCaseData)[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:51 GMT+07:00" name="testLoginRegression" data-provider="regressionLoginData" finished-at="2026-03-17T14:37:52 GMT+07:00" duration-ms="483" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Ký tự đặc biệt/XSS [BoundaryCases]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginRegression -->
+        <test-method is-config="true" signature="setDynamicTestName([Ljava.lang.Object;,java.lang.reflect.Method)[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:51 GMT+07:00" name="setDynamicTestName" finished-at="2026-03-17T14:37:51 GMT+07:00" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[Ljava.lang.Object;@4602f874]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[public void tests.LoginDDTTest.testLoginRegression(framework.models.LoginCaseData)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setDynamicTestName -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:52 GMT+07:00" name="tearDown" finished-at="2026-03-17T14:37:52 GMT+07:00" duration-ms="184" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Ký tự đặc biệt/XSS [BoundaryCases] status=SUCCESS method=LoginDDTTest.testLoginRegression(framework.models.LoginCaseData)[pri:0, instance:tests.LoginDDTTest@72a7c7e0] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="clearTestName()[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:52 GMT+07:00" name="clearTestName" finished-at="2026-03-17T14:37:52 GMT+07:00" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clearTestName -->
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String)[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:52 GMT+07:00" name="setUp" finished-at="2026-03-17T14:37:53 GMT+07:00" duration-ms="1527" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[dev]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setDynamicTestName([Ljava.lang.Object;,java.lang.reflect.Method)[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:53 GMT+07:00" name="setDynamicTestName" finished-at="2026-03-17T14:37:53 GMT+07:00" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[Ljava.lang.Object;@7739aac4]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[public void tests.LoginDDTTest.testLoginRegression(framework.models.LoginCaseData)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setDynamicTestName -->
+        <test-method signature="testLoginRegression(framework.models.LoginCaseData)[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:53 GMT+07:00" name="testLoginRegression" data-provider="regressionLoginData" finished-at="2026-03-17T14:37:54 GMT+07:00" duration-ms="455" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[SQL pattern [BoundaryCases]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginRegression -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:54 GMT+07:00" name="tearDown" finished-at="2026-03-17T14:37:54 GMT+07:00" duration-ms="196" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=SQL pattern [BoundaryCases] status=SUCCESS method=LoginDDTTest.testLoginRegression(framework.models.LoginCaseData)[pri:0, instance:tests.LoginDDTTest@72a7c7e0] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="clearTestName()[pri:0, instance:tests.LoginDDTTest@72a7c7e0]" started-at="2026-03-17T14:37:54 GMT+07:00" name="clearTestName" finished-at="2026-03-17T14:37:54 GMT+07:00" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clearTestName -->
+      </class> <!-- tests.LoginDDTTest -->
+    </test> <!-- Bai3-Login-DDT-AllGroups -->
+  </suite> <!-- Lab9-Bai3-Excel-DDT-Suite -->
+</testng-results>

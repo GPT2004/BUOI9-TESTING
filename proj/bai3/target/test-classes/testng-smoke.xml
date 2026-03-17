@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Lab9-Bai3-Smoke">
+    <parameter name="browser" value="edge"/>
+    <parameter name="env" value="dev"/>
+
+    <test name="Smoke-Only">
+        <groups>
+            <run>
+                <include name="smoke"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="tests.LoginDDTTest"/>
+        </classes>
+    </test>
+</suite>

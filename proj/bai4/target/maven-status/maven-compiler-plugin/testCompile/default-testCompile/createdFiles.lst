@@ -1,0 +1,12 @@
+framework\utils\TestDataFactory.class
+framework\models\UserData.class
+framework\utils\JsonReader.class
+tests\CheckoutTest.class
+framework\pages\CheckoutPage.class
+framework\pages\LoginPage.class
+tests\UserLoginTest.class
+framework\factory\DriverFactory.class
+framework\pages\CartPage.class
+framework\models\CheckoutData.class
+framework\pages\InventoryPage.class
+framework\base\BaseTest.class

@@ -1,0 +1,5 @@
+tests\FailureScreenshotDemoTest.class
+framework\base\BaseTest.class
+tests\ParallelSmokeTest.class
+framework\pages\LoginPage.class
+framework\factory\DriverFactory.class

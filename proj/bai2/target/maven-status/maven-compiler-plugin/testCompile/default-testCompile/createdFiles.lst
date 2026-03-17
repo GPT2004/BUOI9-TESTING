@@ -1,0 +1,8 @@
+tests\CartTest.class
+framework\pages\InventoryPage.class
+framework\base\BaseTest.class
+framework\pages\CheckoutPage.class
+framework\pages\LoginPage.class
+tests\LoginTest.class
+framework\factory\DriverFactory.class
+framework\pages\CartPage.class

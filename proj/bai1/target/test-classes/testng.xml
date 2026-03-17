@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Lab9-Bai1-Suite" parallel="methods" thread-count="3">
+    <parameter name="browser" value="edge"/>
+    <parameter name="env" value="dev"/>
+
+    <test name="Bai1-Parallel-Smoke">
+        <classes>
+            <class name="tests.ParallelSmokeTest"/>
+        </classes>
+    </test>
+</suite>

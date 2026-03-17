@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Bai4 - DDT with JSON + Java Faker" verbose="2">
+    <test name="User Login Test">
+        <classes>
+            <class name="tests.UserLoginTest" />
+        </classes>
+    </test>
+    <test name="Checkout Test">
+        <classes>
+            <class name="tests.CheckoutTest" />
+        </classes>
+    </test>
+</suite>

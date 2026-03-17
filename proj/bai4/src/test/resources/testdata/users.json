@@ -1,0 +1,37 @@
+[
+  {
+    "username": "standard_user",
+    "password": "secret_sauce",
+    "role": "standard",
+    "expectSuccess": true,
+    "description": "Standard user - Success"
+  },
+  {
+    "username": "problem_user",
+    "password": "secret_sauce",
+    "role": "problem",
+    "expectSuccess": true,
+    "description": "Problem user - Success"
+  },
+  {
+    "username": "locked_out_user",
+    "password": "secret_sauce",
+    "role": "locked",
+    "expectSuccess": false,
+    "description": "Locked out user - Failure"
+  },
+  {
+    "username": "standard_user",
+    "password": "wrong_password",
+    "role": "standard",
+    "expectSuccess": false,
+    "description": "Wrong password - Failure"
+  },
+  {
+    "username": "",
+    "password": "secret_sauce",
+    "role": "none",
+    "expectSuccess": false,
+    "description": "Empty username - Failure"
+  }
+]
